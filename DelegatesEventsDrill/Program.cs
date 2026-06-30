@@ -4,7 +4,12 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            var account = new Account(200);
+            account.LowBalanceAllert += message => Console.WriteLine(message);
+
+            account.Withdraw(101);
+
+
         }
     }
 }
